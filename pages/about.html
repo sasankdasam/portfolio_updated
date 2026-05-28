@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>About Me — Sri Sai Sasank Dasam</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    .profile-hero{display:flex;gap:3rem;align-items:flex-start;flex-wrap:wrap;}
+    .profile-photo{position:relative;flex-shrink:0;}
+    .profile-photo img{width:220px;height:270px;object-fit:cover;border-radius:16px;border:2px solid rgba(0,212,255,0.3);display:block;}
+    .profile-photo-glow{position:absolute;inset:-10px;background:radial-gradient(ellipse,rgba(0,212,255,0.15),transparent 70%);border-radius:20px;z-index:-1;}
+    .profile-info{flex:1;min-width:260px;}
+    .profile-name{font-family:var(--font-head);font-size:2.2rem;font-weight:800;color:var(--text);margin-bottom:4px;}
+    .profile-role{color:var(--accent);font-family:var(--font-mono);font-size:0.9rem;margin-bottom:1.2rem;}
+    .profile-bio{font-size:0.95rem;color:var(--text2);line-height:1.8;margin-bottom:1.4rem;}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+    @media(max-width:600px){.two-col{grid-template-columns:1fr;}.profile-photo img{width:160px;height:200px;}}
+  </style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<nav class="navbar">
+  <div class="nav-logo"><span class="logo-bracket">&lt;</span>Sasank<span class="logo-bracket">/&gt;</span></div>
+  <div class="nav-links-sm">
+    <a href="../index.html#about">About</a>
+    <a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a>
+    <a href="education.html">Education</a>
+  </div>
+  <a href="../index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Home</a>
+</nav>
+
+<div class="page-hero">
+  <div class="page-breadcrumb"><a href="../index.html">Home</a><span>/</span><span>About Me</span></div>
+  <div class="page-hero-tag"><i class="fas fa-user"></i> Personal Profile</div>
+  <h1>About <span class="accent">Sri Sai Sasank Dasam</span></h1>
+  <p class="subtitle">Full profile — personal details, background, goals, interests, and everything about me.</p>
+</div>
+
+<div class="page-content">
+
+  <!-- PROFILE CARD -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-id-card"></i> Personal Profile</h3>
+    <div class="detail-card">
+      <div class="profile-hero">
+        <div class="profile-photo">
+          <div class="profile-photo-glow"></div>
+          <img src="../assets/profile.png" alt="Sri Sai Sasank Dasam"/>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name">Sri Sai Sasank Dasam</div>
+          <div class="profile-role">AI Engineer · Data Scientist · NLP Developer</div>
+          <p class="profile-bio">Aspiring Software and AI Engineer with a strong foundation in data science, machine learning, and full-stack development. Experienced in building intelligent, data-driven solutions using Python, NLP, and modern databases. Passionate about solving real-world problems through scalable and impactful technology.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="mailto:sasankdasam@gmail.com" class="link-btn link-btn-primary"><i class="fas fa-envelope"></i> Email Me</a>
+            <a href="https://www.linkedin.com/in/sasank-dasam-24717232b/" target="_blank" class="link-btn link-btn-ghost"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/sasankdasam" target="_blank" class="link-btn link-btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERSONAL DETAILS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-info-circle"></i> Personal Details</h3>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-label">Full Name</div><div class="info-card-value">Sri Sai Sasank Dasam</div></div>
+      <div class="info-card"><div class="info-card-label">Date of Birth</div><div class="info-card-value">2004</div></div>
+      <div class="info-card"><div class="info-card-label">Gender</div><div class="info-card-value">Male</div></div>
+      <div class="info-card"><div class="info-card-label">Nationality</div><div class="info-card-value">Indian</div></div>
+      <div class="info-card"><div class="info-card-label">Home Town</div><div class="info-card-value"><i class="fas fa-map-marker-alt"></i> Tanuku, West Godavari, Andhra Pradesh</div></div>
+      <div class="info-card"><div class="info-card-label">Current Location</div><div class="info-card-value"><i class="fas fa-map-marker-alt"></i> Gurugram, Haryana (University)</div></div>
+      <div class="info-card"><div class="info-card-label">Email</div><div class="info-card-value"><a href="mailto:sasankdasam@gmail.com">sasankdasam@gmail.com</a></div></div>
+      <div class="info-card"><div class="info-card-label">Phone</div><div class="info-card-value"><a href="tel:+917799300070">+91-7799300070</a></div></div>
+      <div class="info-card"><div class="info-card-label">Languages Spoken</div><div class="info-card-value">Telugu (Native) · Hindi (Fluent) · English (Professional)</div></div>
+      <div class="info-card"><div class="info-card-label">Availability</div><div class="info-card-value"><span style="color:var(--green);">● Open to Work</span> — Internships & Full-time</div></div>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-user-tie"></i> Professional Summary</h3>
+    <div class="highlight-box">
+      <p>Computer Science student at <strong>BML Munjal University</strong> specializing in Artificial Intelligence and Machine Learning. I build intelligent, data-driven systems at the intersection of <strong>NLP</strong>, <strong>machine learning</strong>, and <strong>software engineering</strong>. My work has involved processing thousands of data points, building AI-powered risk detection systems, and creating quantitative finance models. I thrive in collaborative environments and am driven by real-world impact.</p>
+    </div>
+  </div>
+
+  <!-- GOALS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-bullseye"></i> Career Objective & 2025–26 Goals</h3>
+    <div class="detail-card">
+      <ul class="detail-list">
+        <li><strong>Land a Data Science / AI-ML internship or full-time role</strong> at a product-based company</li>
+        <li><strong>Master Deep Learning</strong> — CNNs, RNNs, Transformers, and LLM fine-tuning</li>
+        <li><strong>Earn a Cloud Certification</strong> — AWS or Google Cloud (ML specialization)</li>
+        <li><strong>Contribute to Open Source</strong> — ML libraries or data science tooling</li>
+        <li><strong>Build a deployable AI product</strong> with a real user base</li>
+        <li><strong>Improve Competitive Programming</strong> — reach LeetCode 200+ solved milestone</li>
+        <li><strong>Explore FinTech AI</strong> — applying ML to real financial market data</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- STRENGTHS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-star"></i> Personal Strengths</h3>
+    <div class="two-col">
+      <div class="info-card"><div class="info-card-label">Analytical Thinking</div><div class="info-card-value">Breaks complex problems into structured, solvable steps</div></div>
+      <div class="info-card"><div class="info-card-label">Self-Driven</div><div class="info-card-value">Independently learned NLP, ML, and multiple frameworks</div></div>
+      <div class="info-card"><div class="info-card-label">Communication</div><div class="info-card-value">Clear communicator — Telugu, Hindi, English</div></div>
+      <div class="info-card"><div class="info-card-label">Leadership</div><div class="info-card-value">Led 100+ person events and school student council</div></div>
+      <div class="info-card"><div class="info-card-label">Curiosity</div><div class="info-card-value">Constantly upskilling — Kaggle, Coursera, HackerRank</div></div>
+      <div class="info-card"><div class="info-card-label">Adaptability</div><div class="info-card-value">Comfortable learning new domains and tools quickly</div></div>
+    </div>
+  </div>
+
+  <!-- INTERESTS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-heart"></i> Interests & Hobbies</h3>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-label">💹 Finance</div><div class="info-card-value">Tracks stock markets, financial news, and economic trends daily. Completed Yale Financial Markets course.</div></div>
+      <div class="info-card"><div class="info-card-label">🏏 Cricket</div><div class="info-card-value">Enthusiastic cricket fan. Follows Indian cricket and applies strategic thinking from the game to problem solving.</div></div>
+      <div class="info-card"><div class="info-card-label">🧩 Logic Puzzles</div><div class="info-card-value">Enjoys puzzle-solving, competitive programming challenges, and brain teasers to sharpen reasoning skills.</div></div>
+      <div class="info-card"><div class="info-card-label">📰 Global Affairs</div><div class="info-card-value">Actively follows international news, geopolitics, and technology developments around the world.</div></div>
+    </div>
+  </div>
+
+  <!-- SOCIAL LINKS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-link"></i> Online Profiles</h3>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-label">GitHub</div><div class="info-card-value"><a href="https://github.com/sasankdasam" target="_blank">github.com/sasankdasam</a></div></div>
+      <div class="info-card"><div class="info-card-label">LinkedIn</div><div class="info-card-value"><a href="https://www.linkedin.com/in/sasank-dasam-24717232b/" target="_blank">linkedin.com/in/sasank-dasam</a></div></div>
+      <div class="info-card"><div class="info-card-label">Kaggle</div><div class="info-card-value"><a href="https://www.kaggle.com/sasankdasam" target="_blank">kaggle.com/sasankdasam</a></div></div>
+      <div class="info-card"><div class="info-card-label">LeetCode</div><div class="info-card-value"><a href="https://leetcode.com/u/SASI_070/" target="_blank">leetcode.com/u/SASI_070</a></div></div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="page-footer">
+  <p>© 2026 Sri Sai Sasank Dasam</p>
+  <div class="page-footer-links">
+    <a href="../index.html">Home</a><a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a><a href="education.html">Education</a>
+  </div>
+</footer>
+<script src="../js/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Projects — Sri Sai Sasank Dasam</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    .proj-big-icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0;}
+    .proj-header-row{display:flex;gap:1.4rem;align-items:flex-start;flex-wrap:wrap;margin-bottom:1.5rem;}
+    .proj-title-block h2{font-family:var(--font-head);font-size:1.4rem;font-weight:800;color:var(--text);margin-bottom:4px;}
+    .proj-title-block .meta{font-family:var(--font-mono);font-size:.72rem;color:var(--text3);}
+    .step-list{display:flex;flex-direction:column;gap:1rem;}
+    .step{display:flex;gap:1rem;align-items:flex-start;}
+    .step-num{width:30px;height:30px;background:rgba(0,212,255,.1);border:1px solid rgba(0,212,255,.25);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:.72rem;color:var(--accent);flex-shrink:0;margin-top:2px;}
+    .step-body h5{font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:4px;}
+    .step-body p{font-size:.84rem;color:var(--text2);line-height:1.7;}
+    .gh-repo-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;}
+    .gh-repo-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;transition:all .25s;display:flex;flex-direction:column;gap:.8rem;}
+    .gh-repo-card:hover{border-color:rgba(0,212,255,.3);transform:translateY(-3px);box-shadow:var(--shadow);}
+    .gh-repo-card h4{font-family:var(--font-head);font-size:.9rem;font-weight:700;color:var(--accent);}
+    .gh-repo-card p{font-size:.8rem;color:var(--text2);line-height:1.5;flex:1;}
+    .gh-meta{display:flex;gap:10px;font-size:.72rem;color:var(--text3);flex-wrap:wrap;}
+    .gh-meta span{display:flex;align-items:center;gap:4px;}
+    .lang-dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+    .lang-py{background:#3776ab;} .lang-html{background:#e34f26;} .lang-css{background:#1572b6;}
+  </style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<nav class="navbar">
+  <div class="nav-logo"><span class="logo-bracket">&lt;</span>Sasank<span class="logo-bracket">/&gt;</span></div>
+  <div class="nav-links-sm">
+    <a href="about.html">About</a><a href="experience.html">Experience</a>
+    <a href="education.html">Education</a><a href="skills.html">Skills</a>
+  </div>
+  <a href="../index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Home</a>
+</nav>
+
+<div class="page-hero">
+  <div class="page-breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Projects</span></div>
+  <div class="page-hero-tag"><i class="fas fa-rocket"></i> All Projects — Live from GitHub</div>
+  <h1>All <span class="accent">Projects</span></h1>
+  <p class="subtitle">7 repositories · Full technical breakdown, architecture, tech stack, and direct GitHub links for every project.</p>
+</div>
+
+<div class="page-content">
+
+  <!-- METRICS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fab fa-github"></i> GitHub Overview</h3>
+    <div class="metric-row">
+      <div class="metric"><span class="metric-num">14</span><span class="metric-label">Total Repos</span></div>
+      <div class="metric"><span class="metric-num">7</span><span class="metric-label">Featured Below</span></div>
+      <div class="metric"><span class="metric-num">Python</span><span class="metric-label">Primary Lang</span></div>
+      <div class="metric"><span class="metric-num">2025</span><span class="metric-label">Active Since</span></div>
+    </div>
+  </div>
+
+  <!-- ═══ PROJECT 1: REDDIT API ═══ -->
+  <div class="detail-section" id="reddit">
+    <h3 class="detail-section-title"><i class="fab fa-reddit"></i> Social Media Analysis via Reddit API</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(255,69,0,.1);color:#ff4500;"><i class="fab fa-reddit"></i></div>
+        <div class="proj-title-block">
+          <h2>Social Media Analysis Using Reddit API</h2>
+          <div class="meta">📁 sasankdasam/Reddit_api · Python · Big Data Analytics · 2025 · INNODATATICS</div>
+        </div>
+        <span class="badge badge-blue" style="margin-left:auto;">Internship</span>
+      </div>
+      <div class="metric-row">
+        <div class="metric"><span class="metric-num">5000+</span><span class="metric-label">Posts Processed</span></div>
+        <div class="metric"><span class="metric-num">3</span><span class="metric-label">Sentiment Classes</span></div>
+        <div class="metric"><span class="metric-num">MongoDB</span><span class="metric-label">Storage</span></div>
+        <div class="metric"><span class="metric-num">NLP</span><span class="metric-label">Core Tech</span></div>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-exclamation-circle"></i> Problem Statement</h3>
+      <div class="highlight-box"><p>Social media platforms generate millions of unstructured posts daily. Businesses need to understand public sentiment and trending topics at scale — but manual review is impossible. This project automates Reddit data collection, sentiment extraction, and trend analysis using NLP pipelines.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-sitemap"></i> Architecture & Workflow</h3>
+      <div class="detail-card">
+        <div class="step-list">
+          <div class="step"><div class="step-num">01</div><div class="step-body"><h5>Reddit PRAW API Integration</h5><p>Connected to Reddit using PRAW (Python Reddit API Wrapper) with OAuth. Streamed posts from targeted subreddits using keyword filters, time ranges, and score thresholds.</p></div></div>
+          <div class="step"><div class="step-num">02</div><div class="step-body"><h5>NLP Preprocessing Pipeline</h5><p>Removed URLs, HTML, emojis, punctuation. Applied tokenization, stop-word removal, and lemmatization via NLTK. Handled duplicates and nulls with Pandas.</p></div></div>
+          <div class="step"><div class="step-num">03</div><div class="step-body"><h5>Sentiment Classification</h5><p>VADER SentimentIntensityAnalyzer for compound scoring, cross-validated with TextBlob polarity. Classified as Positive / Negative / Neutral with confidence scores.</p></div></div>
+          <div class="step"><div class="step-num">04</div><div class="step-body"><h5>Trend & Keyword Extraction</h5><p>TF-IDF Vectorizer extracted top trending keywords per time window. Identified emerging topics and declining interest patterns across subreddits.</p></div></div>
+          <div class="step"><div class="step-num">05</div><div class="step-body"><h5>MongoDB Storage & Reporting</h5><p>Designed schema with collections for raw posts, processed text, sentiment results, and trend summaries. Batch writes for performance. Dashboard visualization for stakeholders.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">Python 3.10</span><span class="tech-tag">PRAW</span><span class="tech-tag">NLTK</span><span class="tech-tag">TextBlob</span><span class="tech-tag">VADER</span><span class="tech-tag">TF-IDF</span><span class="tech-tag">Scikit-learn</span><span class="tech-tag">Pandas</span><span class="tech-tag">MongoDB</span><span class="tech-tag">PyMongo</span><span class="tech-tag">Matplotlib</span></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-trophy"></i> Results</h3>
+      <ul class="detail-list">
+        <li>Processed and classified <strong>5,000+ Reddit posts</strong> with high throughput</li>
+        <li>3-class sentiment classification using VADER + TextBlob ensemble</li>
+        <li>Top trending keywords & emerging topics identified per subreddit</li>
+        <li>Full MongoDB pipeline — query-ready for analytical reporting</li>
+      </ul>
+    </div>
+    <a href="https://github.com/sasankdasam/Reddit_api" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 2: COSMETIC ═══ -->
+  <div class="detail-section" id="cosmetic">
+    <h3 class="detail-section-title"><i class="fas fa-flask"></i> Cosmetic Ingredient Risk Indicator</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(124,58,237,.12);color:#a78bfa;"><i class="fas fa-flask"></i></div>
+        <div class="proj-title-block">
+          <h2>Cosmetic Ingredient Risk Indicator</h2>
+          <div class="meta">📁 sasankdasam GitHub · Python · AI / OCR / NLP · 2025 · INNODATATICS</div>
+        </div>
+        <span class="badge badge-purple" style="margin-left:auto;">Featured · AI</span>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-exclamation-circle"></i> Problem Statement</h3>
+      <div class="highlight-box"><p>Cosmetic products contain potentially harmful ingredients in small-print labels that consumers cannot easily verify. This AI system automates ingredient extraction from product images using OCR and identifies risk levels through NLP similarity analysis — making safety checks instant.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-sitemap"></i> Architecture & Workflow</h3>
+      <div class="detail-card">
+        <div class="step-list">
+          <div class="step"><div class="step-num">01</div><div class="step-body"><h5>Image Preprocessing (OpenCV)</h5><p>Grayscale conversion, contrast enhancement (CLAHE), noise reduction, deskewing applied to cosmetic product images to maximize OCR accuracy.</p></div></div>
+          <div class="step"><div class="step-num">02</div><div class="step-body"><h5>OCR Text Extraction (Tesseract)</h5><p>Tesseract OCR engine with custom page segmentation mode extracts raw ingredient text from preprocessed images.</p></div></div>
+          <div class="step"><div class="step-num">03</div><div class="step-body"><h5>Ingredient Parsing & Normalization</h5><p>Parsed comma-separated ingredient lists, normalized INCI chemical names (lowercasing, punctuation removal), built clean ingredient arrays per product.</p></div></div>
+          <div class="step"><div class="step-num">04</div><div class="step-body"><h5>NLP Cosine Similarity Matching</h5><p>TF-IDF vectors of extracted ingredients compared against a curated harmful ingredient database using cosine similarity. Threshold: 0.75 for flagging.</p></div></div>
+          <div class="step"><div class="step-num">05</div><div class="step-body"><h5>3-Tier Risk Classification</h5><p>✅ Safe / ⚠️ Moderate Risk / 🔴 High Risk classification. JSON report generated per product with ingredient scores and recommended actions.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">Tesseract OCR</span><span class="tech-tag">OpenCV</span><span class="tech-tag">NLTK</span><span class="tech-tag">Scikit-learn</span><span class="tech-tag">TF-IDF</span><span class="tech-tag">Cosine Similarity</span><span class="tech-tag">Pandas</span><span class="tech-tag">JSON</span></div>
+    </div>
+    <a href="https://github.com/sasankdasam" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 3: TELEGRAM BOT ═══ -->
+  <div class="detail-section" id="telegram">
+    <h3 class="detail-section-title"><i class="fab fa-telegram"></i> Telegram Chat Summary Bot</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(0,136,204,.12);color:#0088cc;"><i class="fab fa-telegram"></i></div>
+        <div class="proj-title-block">
+          <h2>Telegram Chat Summary Bot</h2>
+          <div class="meta">📁 sasankdasam/TelegramChatSummaryBot · Python · Automation · 2025 · GPL-3.0</div>
+        </div>
+        <span class="badge badge-blue" style="margin-left:auto;">Automation</span>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-exclamation-circle"></i> Problem Statement</h3>
+      <div class="highlight-box"><p>Telegram channels and groups generate massive amounts of messages daily. Users struggle to keep up with long chat histories. This bot automatically fetches messages from any Telegram channel or group by username or link and generates a concise, readable summary.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-sitemap"></i> How It Works</h3>
+      <div class="detail-card">
+        <div class="step-list">
+          <div class="step"><div class="step-num">01</div><div class="step-body"><h5>User Input</h5><p>User provides a Telegram channel username (e.g. @channelname) or a direct t.me link as input to the bot.</p></div></div>
+          <div class="step"><div class="step-num">02</div><div class="step-body"><h5>Telethon API Integration</h5><p>Uses Telethon (Telegram MTProto client) with authenticated session to access and fetch message history from the specified channel.</p></div></div>
+          <div class="step"><div class="step-num">03</div><div class="step-body"><h5>Message Extraction & Cleaning</h5><p>Fetches recent messages, strips media/stickers/links, and preprocesses plain text for summarization.</p></div></div>
+          <div class="step"><div class="step-num">04</div><div class="step-body"><h5>AI Summarization</h5><p>NLP/AI pipeline generates a concise, bullet-point or paragraph summary of the chat content — key topics, important announcements, and highlights.</p></div></div>
+          <div class="step"><div class="step-num">05</div><div class="step-body"><h5>Output Delivery</h5><p>Summary delivered back to the user in a clean, readable format. Can be extended to schedule periodic summaries.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">Telethon</span><span class="tech-tag">Telegram MTProto API</span><span class="tech-tag">NLP Summarization</span><span class="tech-tag">NLTK</span><span class="tech-tag">python-dotenv</span><span class="tech-tag">GPL-3.0 License</span></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-file-alt"></i> Repo Details</h3>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-card-label">Repository</div><div class="info-card-value"><a href="https://github.com/sasankdasam/TelegramChatSummaryBot" target="_blank">TelegramChatSummaryBot</a></div></div>
+        <div class="info-card"><div class="info-card-label">Language</div><div class="info-card-value">Python 100%</div></div>
+        <div class="info-card"><div class="info-card-label">License</div><div class="info-card-value">GPL-3.0</div></div>
+        <div class="info-card"><div class="info-card-label">Key Files</div><div class="info-card-value">main.py · .env · .gitignore · Documentation.docx</div></div>
+      </div>
+    </div>
+    <a href="https://github.com/sasankdasam/TelegramChatSummaryBot" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 5: STOCK PREDICTION ═══ -->
+  <div class="detail-section" id="stock">
+    <h3 class="detail-section-title"><i class="fas fa-chart-line"></i> Stock Market Prediction — BAJFINANCE</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(16,185,129,.12);color:var(--green);"><i class="fas fa-chart-line"></i></div>
+        <div class="proj-title-block">
+          <h2>Stock Market Prediction Model (BAJFINANCE)</h2>
+          <div class="meta">📁 sasankdasam GitHub · Python · ML · FinTech · 2024</div>
+        </div>
+        <span class="badge badge-green" style="margin-left:auto;">Finance + ML</span>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-exclamation-circle"></i> Problem Statement</h3>
+      <div class="highlight-box"><p>Traditional stock prediction models use only technical indicators and miss qualitative signals from financial news sentiment. This project fuses <strong>NLP-based sentiment scores</strong> from financial headlines with <strong>technical indicators</strong> (RSI, MACD, Bollinger Bands) to build a more accurate predictive model for BAJFINANCE stock.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-sitemap"></i> Methodology</h3>
+      <div class="detail-card">
+        <div class="step-list">
+          <div class="step"><div class="step-num">01</div><div class="step-body"><h5>Data Collection</h5><p>BAJFINANCE OHLCV data via Yahoo Finance API. Financial news headlines from Economic Times / Moneycontrol scraped for the same period.</p></div></div>
+          <div class="step"><div class="step-num">02</div><div class="step-body"><h5>Technical Indicator Engineering</h5><p>Computed RSI, MACD, Bollinger Bands, 7/21-day MA, EMA, and daily returns as feature inputs capturing price momentum and volatility.</p></div></div>
+          <div class="step"><div class="step-num">03</div><div class="step-body"><h5>Sentiment Feature Extraction</h5><p>VADER sentiment on news headlines. Aggregated daily compound, positive, and negative scores aligned to stock price dates.</p></div></div>
+          <div class="step"><div class="step-num">04</div><div class="step-body"><h5>Feature Fusion & Model Training</h5><p>Combined technical + sentiment features. Trained Random Forest, Gradient Boosting, and Linear Regression. Evaluated with MAE, RMSE, R².</p></div></div>
+          <div class="step"><div class="step-num">05</div><div class="step-body"><h5>Visualization</h5><p>Plotted actual vs predicted prices, feature importance, sentiment trends over time, and technical indicator overlays.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">Pandas</span><span class="tech-tag">NumPy</span><span class="tech-tag">Scikit-learn</span><span class="tech-tag">VADER</span><span class="tech-tag">NLTK</span><span class="tech-tag">Yahoo Finance API</span><span class="tech-tag">Matplotlib</span><span class="tech-tag">Seaborn</span><span class="tech-tag">Random Forest</span><span class="tech-tag">Gradient Boosting</span></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-trophy"></i> Results</h3>
+      <ul class="detail-list">
+        <li>Sentiment-enhanced model outperformed pure technical indicator baseline</li>
+        <li>Demonstrated that <strong>news sentiment significantly impacts short-term price movement</strong></li>
+        <li>MACD and compound sentiment identified as top predictive features</li>
+        <li>Full prediction vs actual visualization with clear graphical output</li>
+      </ul>
+    </div>
+    <a href="https://github.com/sasankdasam" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 6: FRESH FRUIT ═══ -->
+  <div class="detail-section" id="fruit">
+    <h3 class="detail-section-title"><i class="fas fa-apple-alt"></i> Fresh Fruit Image Prediction</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(16,185,129,.12);color:var(--green);"><i class="fas fa-apple-alt"></i></div>
+        <div class="proj-title-block">
+          <h2>Fresh Fruit Image Prediction — Digital Image Processing</h2>
+          <div class="meta">📁 sasankdasam/Fresh-Fruit-Image-Prediction-Digital-Image-Processing- · Computer Vision · 2025</div>
+        </div>
+        <span class="badge badge-green" style="margin-left:auto;">Computer Vision</span>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-info-circle"></i> About</h3>
+      <div class="highlight-box"><p>A <strong>Computer Vision & Digital Image Processing</strong> project for classifying and predicting the freshness of fruit from images. Uses image processing techniques to determine whether a fruit is fresh or rotten — applicable in quality control for agriculture, food industry, and supply chain automation.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-sitemap"></i> Approach</h3>
+      <ul class="detail-list">
+        <li><strong>Image Acquisition</strong> — Fruit images captured under controlled conditions for training dataset</li>
+        <li><strong>Preprocessing</strong> — OpenCV-based resizing, normalization, color space conversion (RGB to HSV/LAB)</li>
+        <li><strong>Feature Extraction</strong> — Texture features, color histograms, edge detection using DIP techniques</li>
+        <li><strong>Classification</strong> — ML model trained to distinguish Fresh vs Rotten fruit with visual feature inputs</li>
+        <li><strong>Prediction Pipeline</strong> — Input any fruit image → predict freshness label with confidence score</li>
+      </ul>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">OpenCV</span><span class="tech-tag">Digital Image Processing</span><span class="tech-tag">Scikit-learn</span><span class="tech-tag">NumPy</span><span class="tech-tag">Matplotlib</span><span class="tech-tag">Computer Vision</span></div>
+    </div>
+    <a href="https://github.com/sasankdasam/Fresh-Fruit-Image-Prediction-Digital-Image-Processing-" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 7: ELEGANCE ═══ -->
+  <div class="detail-section" id="elegance">
+    <h3 class="detail-section-title"><i class="fas fa-glass-cheers"></i> Elegance & Co. — Event Management Website</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(245,158,11,.12);color:var(--orange);"><i class="fas fa-glass-cheers"></i></div>
+        <div class="proj-title-block">
+          <h2>Elegance & Co. — Event Management Platform</h2>
+          <div class="meta">📁 sasankdasam/Elegance · HTML / CSS / JS · Web Development · 2024</div>
+        </div>
+        <span class="badge badge-orange" style="margin-left:auto;">Web Dev</span>
+      </div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-info-circle"></i> About</h3>
+      <div class="highlight-box"><p>A fully responsive, user-centric event management website for planning and coordinating weddings, birthdays, and corporate events. Built with pure HTML, CSS, and JavaScript — clean UI, service showcase, event booking inquiry form, and gallery section.</p></div>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-list"></i> Features</h3>
+      <ul class="detail-list">
+        <li><strong>Hero Section</strong> — Professional landing with brand identity, tagline, and CTAs</li>
+        <li><strong>Services Showcase</strong> — Wedding, birthday, corporate, and themed event packages</li>
+        <li><strong>Gallery</strong> — Image gallery of past events with category filtering</li>
+        <li><strong>Booking Form</strong> — Event inquiry form with date picker, event type, and guest count</li>
+        <li><strong>Testimonials</strong> — Client reviews section building trust</li>
+        <li><strong>Fully Responsive</strong> — Mobile, tablet, and desktop optimized</li>
+      </ul>
+    </div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Flexbox</span><span class="tech-tag">CSS Grid</span><span class="tech-tag">Responsive Design</span><span class="tech-tag">Form Validation</span></div>
+    </div>
+    <a href="https://github.com/sasankdasam/Elegance" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ═══ PROJECT 8: PORTFOLIO WEBSITE ═══ -->
+  <div class="detail-section" id="portfolio">
+    <h3 class="detail-section-title"><i class="fas fa-globe"></i> Portfolio Website</h3>
+    <div class="detail-card">
+      <div class="proj-header-row">
+        <div class="proj-big-icon" style="background:rgba(0,212,255,.1);color:var(--accent);"><i class="fas fa-globe"></i></div>
+        <div class="proj-title-block">
+          <h2>Personal Portfolio Website</h2>
+          <div class="meta">📁 sasankdasam/Portfolio-Website · CSS (⭐1) · Web · 2025</div>
+        </div>
+        <span class="badge badge-blue" style="margin-left:auto;">⭐ 1 Star</span>
+      </div>
+    </div>
+    <div class="highlight-box"><p>A professional personal portfolio website built to showcase projects, skills, experience, and certifications. Multi-section responsive design with dark theme, animations, and professional developer branding. This is the <strong>most starred</strong> repository on the account.</p></div>
+    <div class="detail-section">
+      <h3 class="detail-section-title"><i class="fas fa-microchip"></i> Tech Stack</h3>
+      <div class="tech-tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Dark Theme</span><span class="tech-tag">Animations</span><span class="tech-tag">Responsive</span></div>
+    </div>
+    <a href="https://github.com/sasankdasam/Portfolio-Website" target="_blank" class="link-btn link-btn-primary" style="width:fit-content;"><i class="fab fa-github"></i> View on GitHub</a>
+  </div>
+
+  <!-- ALL REPOS QUICK LINKS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fab fa-github"></i> All GitHub Repositories</h3>
+    <div class="gh-repo-row">
+      <a href="https://github.com/sasankdasam/Reddit_api" target="_blank" class="gh-repo-card">
+        <h4><i class="fab fa-reddit" style="margin-right:6px;color:#ff4500;"></i>Reddit_api</h4>
+        <p>NLP-based social media analysis pipeline using Reddit API + MongoDB</p>
+        <div class="gh-meta"><span><span class="lang-dot lang-py"></span> Python</span></div>
+      </a>
+      <a href="https://github.com/sasankdasam/TelegramChatSummaryBot" target="_blank" class="gh-repo-card">
+        <h4><i class="fab fa-telegram" style="margin-right:6px;color:#0088cc;"></i>TelegramChatSummaryBot</h4>
+        <p>Fetch Telegram chats and generate AI summaries by username or link</p>
+        <div class="gh-meta"><span><span class="lang-dot lang-py"></span> Python</span><span>GPL-3.0</span></div>
+      </a>
+
+      <a href="https://github.com/sasankdasam/Fresh-Fruit-Image-Prediction-Digital-Image-Processing-" target="_blank" class="gh-repo-card">
+        <h4><i class="fas fa-apple-alt" style="margin-right:6px;color:var(--green);"></i>Fresh Fruit Image Prediction</h4>
+        <p>Computer vision project — freshness prediction using digital image processing</p>
+        <div class="gh-meta"><span>Computer Vision</span></div>
+      </a>
+      <a href="https://github.com/sasankdasam/Elegance" target="_blank" class="gh-repo-card">
+        <h4><i class="fas fa-glass-cheers" style="margin-right:6px;color:var(--orange);"></i>Elegance</h4>
+        <p>Event management website — weddings, birthdays, corporate events</p>
+        <div class="gh-meta"><span><span class="lang-dot lang-html"></span> HTML</span></div>
+      </a>
+      <a href="https://github.com/sasankdasam/Portfolio-Website" target="_blank" class="gh-repo-card">
+        <h4><i class="fas fa-globe" style="margin-right:6px;color:var(--accent);"></i>Portfolio-Website ⭐1</h4>
+        <p>Personal portfolio website — most starred repository</p>
+        <div class="gh-meta"><span><span class="lang-dot lang-css"></span> CSS</span></div>
+      </a>
+      <a href="https://github.com/sasankdasam/sasankdasam" target="_blank" class="gh-repo-card">
+        <h4><i class="fab fa-github" style="margin-right:6px;"></i>sasankdasam (Profile)</h4>
+        <p>GitHub profile README — animated header, stats, skills, and more</p>
+        <div class="gh-meta"><span>README Profile</span></div>
+      </a>
+      <a href="https://github.com/sasankdasam" target="_blank" class="gh-repo-card" style="border-color:rgba(0,212,255,.2);">
+        <h4><i class="fab fa-github" style="margin-right:6px;color:var(--accent);"></i>View All 14 Repositories →</h4>
+        <p>See the complete list of all public repositories on GitHub</p>
+        <div class="gh-meta"><span>github.com/sasankdasam</span></div>
+      </a>
+    </div>
+  </div>
+
+</div>
+<footer class="page-footer">
+  <p>© 2026 Sri Sai Sasank Dasam</p>
+  <div class="page-footer-links">
+    <a href="../index.html">Home</a><a href="experience.html">Experience</a>
+    <a href="education.html">Education</a><a href="skills.html">Skills</a>
+  </div>
+</footer>
+<script src="../js/page.js"></script>
+</body>
+</html>

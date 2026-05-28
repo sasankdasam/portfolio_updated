@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Skills — Sri Sai Sasank Dasam</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    .skill-detail-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;margin-bottom:1rem;display:flex;gap:1.4rem;align-items:flex-start;transition:all .25s;}
+    .skill-detail-card:hover{border-color:rgba(0,212,255,.25);transform:translateX(4px);}
+    .sk-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;}
+    .sk-body{flex:1;}
+    .sk-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;flex-wrap:wrap;gap:8px;}
+    .sk-top h4{font-family:var(--font-head);font-size:1rem;font-weight:700;color:var(--text);}
+    .sk-level{font-family:var(--font-mono);font-size:0.72rem;padding:3px 10px;border-radius:100px;}
+    .level-adv{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.3);color:var(--green);}
+    .level-int{background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.2);color:var(--accent);}
+    .level-beg{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);color:var(--orange);}
+    .sk-bar-wrap{height:6px;background:var(--bg3);border-radius:4px;overflow:hidden;margin-bottom:8px;}
+    .sk-bar{height:100%;border-radius:4px;background:linear-gradient(to right,var(--accent),var(--accent2));width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1);}
+    .sk-bar.anim{width:var(--w);}
+    .sk-desc{font-size:.82rem;color:var(--text2);line-height:1.6;}
+    .sk-used{font-size:.72rem;color:var(--text3);margin-top:6px;}
+    .sk-used span{color:var(--accent);}
+    .radar-wrap{display:flex;justify-content:center;padding:2rem 0;}
+  </style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<nav class="navbar">
+  <div class="nav-logo"><span class="logo-bracket">&lt;</span>Sasank<span class="logo-bracket">/&gt;</span></div>
+  <div class="nav-links-sm">
+    <a href="about.html">About</a><a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a><a href="education.html">Education</a>
+  </div>
+  <a href="../index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Home</a>
+</nav>
+
+<div class="page-hero">
+  <div class="page-breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Skills</span></div>
+  <div class="page-hero-tag"><i class="fas fa-microchip"></i> Technical Expertise</div>
+  <h1>Tech <span class="accent">Stack</span> & Skills</h1>
+  <p class="subtitle">Full breakdown of every skill — proficiency level, years of use, tools used in projects, and what I've built with each.</p>
+</div>
+
+<div class="page-content">
+
+  <!-- OVERVIEW METRICS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-chart-pie"></i> Skill Overview</h3>
+    <div class="metric-row">
+      <div class="metric"><span class="metric-num">6</span><span class="metric-label">Languages</span></div>
+      <div class="metric"><span class="metric-num">5</span><span class="metric-label">AI/ML Tools</span></div>
+      <div class="metric"><span class="metric-num">6</span><span class="metric-label">Dev Tools</span></div>
+      <div class="metric"><span class="metric-num">3</span><span class="metric-label">Advanced</span></div>
+      <div class="metric"><span class="metric-num">2+</span><span class="metric-label">Years Python</span></div>
+    </div>
+  </div>
+
+  <!-- PROGRAMMING LANGUAGES -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-terminal"></i> Programming Languages</h3>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(55,118,171,.12);color:#3776ab;"><i class="fab fa-python"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Python</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:88%"></div></div>
+        <p class="sk-desc">Primary language for all AI/ML, NLP, and data science work. Used for scripting, data pipelines, automation, and model building. Most proficient and most-used language.</p>
+        <p class="sk-used">Used in: <span>Social Media Analysis · Cosmetic Risk Indicator · Stock Prediction · INNODATATICS Internship · Kaggle</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(237,139,0,.12);color:#ed8b00;"><i class="fab fa-java"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Java</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:72%"></div></div>
+        <p class="sk-desc">Object-oriented programming, data structures implementation, university coursework projects. Used for DSA problem solving on LeetCode (11 problems solved in Java).</p>
+        <p class="sk-used">Used in: <span>LeetCode DSA · University OOP Course · IntelliJ IDEA Projects</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(0,89,204,.12);color:#0059cc;"><i class="fas fa-copyright"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>C++</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:68%"></div></div>
+        <p class="sk-desc">Systems-level programming, memory management, competitive programming problems. Covered in university coursework with focus on data structures and algorithms.</p>
+        <p class="sk-used">Used in: <span>University DSA Course · Competitive Programming · System Programming Labs</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(247,223,30,.12);color:#c9a800;"><i class="fab fa-js"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>JavaScript</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:65%"></div></div>
+        <p class="sk-desc">Frontend interactivity, DOM manipulation, form validation, and basic event-driven programming. Used in web development projects for client-side logic.</p>
+        <p class="sk-used">Used in: <span>Elegance & Co. Website · University Web Tech Course</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(204,41,39,.12);color:#cc2927;"><i class="fas fa-database"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>SQL</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:80%"></div></div>
+        <p class="sk-desc">Relational database querying, joins, aggregations, subqueries, stored procedures, and database design. Experienced with MySQL and Microsoft SQL Server (SSMS).</p>
+        <p class="sk-used">Used in: <span>DBMS University Course · SSMS Projects · Data Analysis Tasks</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(227,79,38,.12);color:#e34f26;"><i class="fab fa-html5"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>HTML5 & CSS3</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:75%"></div></div>
+        <p class="sk-desc">Semantic HTML, responsive layouts using Flexbox and Grid, CSS animations, and cross-browser compatible styling. Used for building structured, modern web UIs.</p>
+        <p class="sk-used">Used in: <span>Elegance & Co. Website · This Portfolio · University Web Projects</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI / ML -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-brain"></i> AI / Machine Learning</h3>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(255,111,0,.12);color:#ff6f00;"><i class="fas fa-cogs"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Machine Learning</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:82%"></div></div>
+        <p class="sk-desc">Supervised and unsupervised learning, model selection, cross-validation, hyperparameter tuning. Experienced with Random Forest, Gradient Boosting, SVM, and Linear models using Scikit-learn.</p>
+        <p class="sk-used">Used in: <span>Stock Market Prediction · Cosmetic Risk Indicator · INNODATATICS Internship</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(142,36,237,.12);color:#8e24ed;"><i class="fas fa-comment-alt"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>NLP & Sentiment Analysis</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:80%"></div></div>
+        <p class="sk-desc">Text preprocessing (tokenization, lemmatization, stop-word removal), TF-IDF vectorization, VADER and TextBlob sentiment analysis, and cosine similarity matching. Core expertise area.</p>
+        <p class="sk-used">Used in: <span>Reddit Social Media Analysis · Stock Sentiment Model · Cosmetic NLP Matching</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(0,212,255,.1);color:var(--accent);"><i class="fas fa-broom"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Data Cleaning & Feature Engineering</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:85%"></div></div>
+        <p class="sk-desc">Handling missing values, outlier detection, normalization, one-hot encoding, feature scaling, and correlation analysis. Essential part of every data project workflow.</p>
+        <p class="sk-used">Used in: <span>All ML Projects · INNODATATICS Internship · EDA Tasks</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(16,185,129,.12);color:var(--green);"><i class="fas fa-chart-pie"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Data Visualization</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:75%"></div></div>
+        <p class="sk-desc">Creating insightful charts, plots, and dashboards using Matplotlib and Seaborn. Visualized stock predictions, sentiment trends, feature importance, and data distributions.</p>
+        <p class="sk-used">Used in: <span>Stock Prediction Visualization · INNODATATICS Dashboards · EDA Reports</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(245,158,11,.12);color:var(--orange);"><i class="fas fa-eye"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>OCR (Tesseract / OpenCV)</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:60%"></div></div>
+        <p class="sk-desc">Optical Character Recognition for extracting text from images. Applied image preprocessing (grayscale, contrast, noise reduction) using OpenCV before passing to Tesseract for high-accuracy extraction.</p>
+        <p class="sk-used">Used in: <span>Cosmetic Ingredient Risk Indicator (INNODATATICS)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DATABASES & TOOLS -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-server"></i> Databases & Tools</h3>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(71,162,72,.12);color:#47a248;"><i class="fas fa-leaf"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>MongoDB</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:80%"></div></div>
+        <p class="sk-desc">NoSQL document database for storing semi-structured and unstructured data. Designed schemas, built collections, ran aggregation pipelines, and used PyMongo for Python integration.</p>
+        <p class="sk-used">Used in: <span>Reddit Analysis Pipeline · INNODATATICS Internship · Data Storage Projects</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(68,121,161,.12);color:#4479a1;"><i class="fas fa-table"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>MySQL & SSMS</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:72%"></div></div>
+        <p class="sk-desc">Relational database management for structured data. Created tables, wrote complex SQL queries, managed relationships, and used Microsoft SQL Server Management Studio for Windows-based projects.</p>
+        <p class="sk-used">Used in: <span>University DBMS Course · SQL Practice Projects · SSMS Labs</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(24,23,23,.3);color:#ccc;"><i class="fab fa-github"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Git & GitHub</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:85%"></div></div>
+        <p class="sk-desc">Version control, branching, merging, pull requests, and collaborative development. All projects maintained on GitHub with regular commits and proper documentation.</p>
+        <p class="sk-used">Used in: <span>All Projects · Portfolio · Open Source Contributions</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(249,171,0,.12);color:#f9ab00;"><i class="fas fa-flask"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Google Colab</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:88%"></div></div>
+        <p class="sk-desc">Cloud-based Jupyter notebook environment for ML experiments. Used GPU acceleration for model training, installed custom packages, and shared reproducible notebooks for project work.</p>
+        <p class="sk-used">Used in: <span>All ML/NLP Projects · Kaggle Notebooks · University AI Labs</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(242,78,30,.12);color:#f24e1e;"><i class="fab fa-figma"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>Figma</h4><span class="sk-level level-int">Intermediate</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:60%"></div></div>
+        <p class="sk-desc">UI/UX design and prototyping tool for wireframing web interfaces before development. Used for planning layouts, components, and user flows for web projects.</p>
+        <p class="sk-used">Used in: <span>Elegance & Co. UI Design · University Design Projects</span></p>
+      </div>
+    </div>
+
+    <div class="skill-detail-card">
+      <div class="sk-icon" style="background:rgba(0,122,204,.12);color:#007acc;"><i class="fas fa-code"></i></div>
+      <div class="sk-body">
+        <div class="sk-top"><h4>VS Code & IntelliJ IDEA</h4><span class="sk-level level-adv">Advanced</span></div>
+        <div class="sk-bar-wrap"><div class="sk-bar" style="--w:90%"></div></div>
+        <p class="sk-desc">Primary development environments. VS Code for Python, web, and data science work with extensions. IntelliJ IDEA for Java projects with smart code completion and debugging.</p>
+        <p class="sk-used">Used in: <span>Daily Development · All Projects · University Coursework</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CURRENTLY LEARNING -->
+  <div class="detail-section">
+    <h3 class="detail-section-title"><i class="fas fa-graduation-cap"></i> Currently Learning / Next Up</h3>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-label">🧠 Deep Learning</div><div class="info-card-value">CNNs, RNNs, Transformers — PyTorch & TensorFlow</div></div>
+      <div class="info-card"><div class="info-card-label">☁️ Cloud (AWS/GCP)</div><div class="info-card-value">ML deployment on cloud — SageMaker, Vertex AI</div></div>
+      <div class="info-card"><div class="info-card-label">🤖 LLMs</div><div class="info-card-value">Fine-tuning language models, RAG systems, LangChain</div></div>
+      <div class="info-card"><div class="info-card-label">🐳 Docker</div><div class="info-card-value">Containerizing ML pipelines and web applications</div></div>
+    </div>
+  </div>
+
+</div>
+<footer class="page-footer">
+  <p>© 2026 Sri Sai Sasank Dasam</p>
+  <div class="page-footer-links">
+    <a href="../index.html">Home</a><a href="about.html">About</a>
+    <a href="projects.html">Projects</a><a href="experience.html">Experience</a>
+  </div>
+</footer>
+<script src="../js/page.js"></script>
+<script>
+  // Animate skill bars when visible
+  const bars = document.querySelectorAll('.sk-bar');
+  const barObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('anim'); });
+  }, {threshold:0.3});
+  bars.forEach(b => barObs.observe(b));
+</script>
+</body>
+</html>

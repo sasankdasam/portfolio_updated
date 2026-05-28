@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sri Sai Sasank Dasam — AI Engineer & Data Scientist</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+  .detail-page-link{display:inline-flex;align-items:center;gap:6px;font-size:0.78rem;color:var(--accent);border:1px solid rgba(0,212,255,0.25);padding:5px 12px;border-radius:6px;transition:all 0.2s;white-space:nowrap;font-family:var(--font-mono);margin-left:auto;}
+  .detail-page-link:hover{background:rgba(0,212,255,0.08);}
+  .hero-photo-wrap{position:relative;width:300px;height:370px;flex-shrink:0;}
+  .hero-photo-wrap img{width:100%;height:100%;object-fit:cover;border-radius:20px;position:relative;z-index:1;border:2px solid rgba(0,212,255,0.25);}
+  .hero-photo-glow{position:absolute;inset:-12px;background:radial-gradient(ellipse,rgba(0,212,255,0.18),transparent 70%);border-radius:24px;z-index:0;animation:pulse-glow 3s ease-in-out infinite;}
+  .hero-photo-ring{position:absolute;inset:-2px;border-radius:22px;border:1px dashed rgba(0,212,255,0.3);z-index:2;animation:spin 18s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+<canvas id="bgCanvas"></canvas>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-logo"><span class="logo-bracket">&lt;</span>Sasank<span class="logo-bracket">/&gt;</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#certifications" class="nav-link">Certs</a></li>
+    <li><a href="pages/achievements.html" class="nav-link">Awards</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-cta"><a href="assets/resume.pdf" download class="btn-resume"><i class="fas fa-download"></i> Resume</a></div>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#hero" onclick="closeMobile()">Home</a></li>
+    <li><a href="#about" onclick="closeMobile()">About</a></li>
+    <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
+    <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+    <li><a href="#experience" onclick="closeMobile()">Experience</a></li>
+    <li><a href="#education" onclick="closeMobile()">Education</a></li>
+    <li><a href="#certifications" onclick="closeMobile()">Certifications</a></li>
+    <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <div class="hero-tag reveal-up"><span class="tag-dot"></span> Available for Internships & Collaborations</div>
+    <h1 class="hero-name reveal-up">Sri Sai<br/><span class="name-accent">Sasank</span> Dasam</h1>
+    <div class="hero-title reveal-up"><span class="title-line"></span><span id="typedTitle"></span><span class="type-cursor">|</span><span class="title-line"></span></div>
+    <p class="hero-tagline reveal-up">Building intelligent systems using <em>AI</em>, <em>NLP</em>, and scalable data-driven technologies.</p>
+    <div class="hero-cta reveal-up">
+      <a href="#projects" class="btn-primary"><span>View Projects</span><i class="fas fa-arrow-right"></i></a>
+      <a href="#contact" class="btn-secondary">Contact Me</a>
+      <a href="assets/resume.pdf" download class="btn-ghost"><i class="fas fa-file-alt"></i> Resume</a>
+    </div>
+    <div class="hero-socials reveal-up">
+      <a href="https://github.com/sasankdasam" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/sasank-dasam-24717232b/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://leetcode.com/u/SASI_070/" target="_blank"><i class="fas fa-code"></i></a>
+      <a href="https://www.kaggle.com/sasankdasam" target="_blank"><i class="fab fa-kaggle"></i></a>
+      <a href="mailto:sasankdasam@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-photo-wrap reveal-up">
+      <div class="hero-photo-glow"></div>
+      <img src="assets/profile.png" alt="Sri Sai Sasank Dasam"/>
+      <div class="hero-photo-ring"></div>
+    </div>
+    <div class="stat-cards">
+      <div class="stat-card" style="--delay:0s"><span class="stat-num" data-count="7">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat-card" style="--delay:0.2s"><span class="stat-num" data-count="7">0</span><span class="stat-label">Tech Skills</span></div>
+      <div class="stat-card" style="--delay:0.4s"><span class="stat-num" data-count="4">0</span><span class="stat-label">Certs</span></div>
+      <div class="stat-card" style="--delay:0.6s"><span class="stat-num" data-count="95">0</span><span class="stat-label">12th %</span></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><div class="scroll-line"></div><span>Scroll</span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <h2 class="section-title">About <span class="accent">Me</span></h2>
+    <div class="section-line"></div>
+    <a href="pages/about.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="about-intro">I'm a <strong>Computer Science student</strong> at BML Munjal University specializing in AI & ML, passionate about building systems that solve real-world problems through data.</p>
+      <p>My work spans <strong>NLP-based social analytics</strong>, <strong>AI-powered risk detection</strong>, and <strong>quantitative finance models</strong>.</p>
+      <p>Beyond code, I'm deeply interested in <strong>financial markets</strong>, follow global news, and enjoy the strategic thinking in cricket.</p>
+      <div class="about-highlights">
+        <div class="highlight-item"><i class="fas fa-map-marker-alt"></i><span>Tanuku, Andhra Pradesh (Home) | Gurugram, Haryana (University)</span></div>
+        <div class="highlight-item"><i class="fas fa-envelope"></i><span>sasankdasam@gmail.com</span></div>
+        <div class="highlight-item"><i class="fas fa-phone"></i><span>+91-7799300070</span></div>
+        <div class="highlight-item"><i class="fas fa-graduation-cap"></i><span>B.Tech CSE — GPA 7.95/10</span></div>
+        <div class="highlight-item"><i class="fas fa-language"></i><span>Telugu · Hindi · English</span></div>
+      </div>
+    </div>
+    <div class="about-card-grid">
+      <div class="about-card ac-blue"><i class="fas fa-robot"></i><h4>AI / ML</h4><p>Building models that learn, predict, and adapt</p></div>
+      <div class="about-card ac-teal"><i class="fas fa-comment-dots"></i><h4>NLP</h4><p>Extracting meaning from unstructured text</p></div>
+      <div class="about-card ac-purple"><i class="fas fa-chart-bar"></i><h4>Data Science</h4><p>Turning raw data into actionable insights</p></div>
+      <div class="about-card ac-orange"><i class="fas fa-chart-line"></i><h4>FinTech</h4><p>Applying AI to financial markets</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section skills">
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
+    <div class="section-line"></div>
+    <a href="pages/skills.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="skills-categories">
+    <div class="skill-category">
+      <h3 class="cat-title"><i class="fas fa-terminal"></i> Programming Languages</h3>
+      <div class="skill-pills">
+        <div class="skill-pill" data-level="Advanced"><i class="fab fa-python"></i><span>Python</span><div class="pill-bar"><div class="pill-fill" style="--w:88%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fab fa-java"></i><span>Java</span><div class="pill-bar"><div class="pill-fill" style="--w:72%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fas fa-copyright"></i><span>C++</span><div class="pill-bar"><div class="pill-fill" style="--w:68%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fab fa-js"></i><span>JavaScript</span><div class="pill-bar"><div class="pill-fill" style="--w:65%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-database"></i><span>SQL</span><div class="pill-bar"><div class="pill-fill" style="--w:80%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fab fa-html5"></i><span>HTML/CSS</span><div class="pill-bar"><div class="pill-fill" style="--w:75%"></div></div></div>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3 class="cat-title"><i class="fas fa-brain"></i> AI / Machine Learning</h3>
+      <div class="skill-pills">
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-cogs"></i><span>Machine Learning</span><div class="pill-bar"><div class="pill-fill" style="--w:82%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-comment-alt"></i><span>NLP & Sentiment</span><div class="pill-bar"><div class="pill-fill" style="--w:80%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-broom"></i><span>Data Cleaning</span><div class="pill-bar"><div class="pill-fill" style="--w:85%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fas fa-chart-pie"></i><span>Feature Engineering</span><div class="pill-bar"><div class="pill-fill" style="--w:78%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fas fa-eye"></i><span>OCR Systems</span><div class="pill-bar"><div class="pill-fill" style="--w:60%"></div></div></div>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3 class="cat-title"><i class="fas fa-server"></i> Databases & Tools</h3>
+      <div class="skill-pills">
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-leaf"></i><span>MongoDB</span><div class="pill-bar"><div class="pill-fill" style="--w:80%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fas fa-table"></i><span>MySQL / SSMS</span><div class="pill-bar"><div class="pill-fill" style="--w:72%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fab fa-github"></i><span>Git & GitHub</span><div class="pill-bar"><div class="pill-fill" style="--w:85%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-flask"></i><span>Google Colab</span><div class="pill-bar"><div class="pill-fill" style="--w:88%"></div></div></div>
+        <div class="skill-pill" data-level="Intermediate"><i class="fab fa-figma"></i><span>Figma</span><div class="pill-bar"><div class="pill-fill" style="--w:60%"></div></div></div>
+        <div class="skill-pill" data-level="Advanced"><i class="fas fa-code"></i><span>VS Code / IntelliJ</span><div class="pill-bar"><div class="pill-fill" style="--w:90%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+    <div class="section-line"></div>
+    <a href="pages/projects.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="project-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="ai">AI / ML</button>
+    <button class="filter-btn" data-filter="nlp">NLP</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="finance">Finance</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card" data-cat="nlp ai">
+      <div class="project-header"><div class="project-icon"><i class="fab fa-reddit"></i></div><div class="project-tags"><span class="tag">NLP</span><span class="tag">Big Data</span></div></div>
+      <h3>Social Media Analysis via Reddit API</h3>
+      <p>NLP pipeline processing 5,000+ Reddit posts for sentiment & trend analysis stored in MongoDB.</p>
+      <div class="project-tech"><span>Python</span><span>NLTK</span><span>Reddit API</span><span>MongoDB</span></div>
+      <div class="project-links"><a href="pages/projects.html#reddit" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+    <div class="project-card featured" data-cat="ai nlp">
+      <div class="project-badge">Featured</div>
+      <div class="project-header"><div class="project-icon"><i class="fas fa-flask"></i></div><div class="project-tags"><span class="tag">AI</span><span class="tag">OCR</span></div></div>
+      <h3>Cosmetic Ingredient Risk Indicator</h3>
+      <p>AI-driven OCR + NLP system detecting harmful ingredients in cosmetic products.</p>
+      <div class="project-tech"><span>Python</span><span>OCR</span><span>NLP</span><span>Scikit-learn</span></div>
+      <div class="project-links"><a href="pages/projects.html#cosmetic" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+    <div class="project-card" data-cat="finance ai">
+      <div class="project-header"><div class="project-icon"><i class="fas fa-chart-line"></i></div><div class="project-tags"><span class="tag">Finance</span><span class="tag">ML</span></div></div>
+      <h3>Stock Market Prediction — BAJFINANCE</h3>
+      <p>Quantitative prediction model fusing sentiment analysis with technical indicators.</p>
+      <div class="project-tech"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span></div>
+      <div class="project-links"><a href="pages/projects.html#stock" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+    <div class="project-card" data-cat="web">
+      <div class="project-header"><div class="project-icon"><i class="fas fa-glass-cheers"></i></div><div class="project-tags"><span class="tag">Web</span><span class="tag">UI/UX</span></div></div>
+      <h3>Elegance & Co. — Event Management</h3>
+      <p>User-centric event management platform for weddings, birthdays, and corporate events.</p>
+      <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <div class="project-links"><a href="pages/projects.html#elegance" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+    <div class="project-card" data-cat="ai">
+      <div class="project-header"><div class="project-icon" style="background:rgba(0,136,204,.12);color:#0088cc;"><i class="fab fa-telegram"></i></div><div class="project-tags"><span class="tag">Automation</span><span class="tag">Python</span></div></div>
+      <h3>Telegram Chat Summary Bot</h3>
+      <p>Fetches Telegram channel messages by username or link and generates AI-powered concise summaries.</p>
+      <div class="project-tech"><span>Python</span><span>Telethon</span><span>NLP</span></div>
+      <div class="project-links"><a href="pages/projects.html#telegram" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+
+    <div class="project-card" data-cat="ai">
+      <div class="project-header"><div class="project-icon" style="background:rgba(16,185,129,.12);color:var(--green);"><i class="fas fa-apple-alt"></i></div><div class="project-tags"><span class="tag">CV</span><span class="tag">Image Processing</span></div></div>
+      <h3>Fresh Fruit Image Prediction</h3>
+      <p>Computer vision system predicting fruit freshness using digital image processing & ML classification.</p>
+      <div class="project-tech"><span>Python</span><span>OpenCV</span><span>Scikit-learn</span></div>
+      <div class="project-links"><a href="pages/projects.html#fruit" class="proj-link"><i class="fas fa-info-circle"></i> Details</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section experience">
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+    <div class="section-line"></div>
+    <a href="pages/experience.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="tl-header">
+          <div><h3>Data Scientist Intern</h3><h4>INNODATATICS — Hyderabad</h4></div>
+          <span class="tl-date"><i class="fas fa-calendar-alt"></i> June – July 2025</span>
+        </div>
+        <ul class="tl-points">
+          <li>Built analytics pipelines using <strong>Python, REST APIs & MongoDB</strong></li>
+          <li>Developed interactive dashboards for business insight visualization</li>
+          <li>NLP-based social media analysis with Reddit API</li>
+        </ul>
+        <div class="tl-tags"><span>Python</span><span>MongoDB</span><span>REST APIs</span><span>NLP</span></div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="tl-header">
+          <div><h3>Internshala Student Partner</h3><h4>Internshala</h4></div>
+          <span class="tl-date"><i class="fas fa-calendar-alt"></i> Jan 2025</span>
+        </div>
+        <ul class="tl-points"><li>Led outreach & leadership initiatives on campus</li><li>Professional communication & career development training</li></ul>
+        <div class="tl-tags"><span>Leadership</span><span>Communication</span></div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="tl-header">
+          <div><h3>Event Management Lead</h3><h4>Culinary Club — BML Munjal University</h4></div>
+          <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2024</span>
+        </div>
+        <ul class="tl-points"><li>Led culinary events for 100+ participants</li><li>Coordinated logistics, scheduling & team operations</li></ul>
+        <div class="tl-tags"><span>Event Management</span><span>Leadership</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section education">
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <h2 class="section-title"><span class="accent">Education</span></h2>
+    <div class="section-line"></div>
+    <a href="pages/education.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="edu-cards">
+    <div class="edu-card">
+      <div class="edu-icon"><i class="fas fa-university"></i></div>
+      <div class="edu-badge">Current</div>
+      <h3>BML Munjal University</h3>
+      <h4>B.Tech in Computer Science Engineering</h4>
+      <p class="edu-period"><i class="fas fa-calendar"></i> Aug 2023 – Present</p>
+      <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Gurugram, Haryana</p>
+      <div class="edu-gpa"><span class="gpa-label">Cumulative GPA</span><span class="gpa-value">7.95 / 10.0</span></div>
+      <div class="edu-courses"><span>Machine Learning</span><span>DBMS</span><span>DSA</span><span>OS</span><span>CN</span></div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-icon"><i class="fas fa-school"></i></div>
+      <h3>Sri Chaitanya Junior College</h3>
+      <h4>12th Standard — MPC Stream</h4>
+      <p class="edu-period"><i class="fas fa-calendar"></i> 2021 – 2023</p>
+      <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Vijayawada, Andhra Pradesh</p>
+      <div class="edu-gpa"><span class="gpa-label">Percentage</span><span class="gpa-value">95 / 100</span></div>
+      <div class="edu-courses"><span>Mathematics</span><span>Physics</span><span>Chemistry</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section certifications">
+  <div class="section-header">
+    <span class="section-number">06</span>
+    <h2 class="section-title"><span class="accent">Certifications</span> & Awards</h2>
+    <div class="section-line"></div>
+    <a href="pages/achievements.html" class="detail-page-link" style="margin-right:4px"><i class="fas fa-trophy"></i> Achievements</a>
+    <a href="pages/certifications.html" class="detail-page-link"><i class="fas fa-external-link-alt"></i> Full Details</a>
+  </div>
+  <div class="cert-grid">
+    <div class="cert-card"><div class="cert-logo google"><i class="fab fa-google"></i></div><div class="cert-info"><h4>Start Writing Prompts Like a Pro</h4><p>Google — via Coursera</p><span class="cert-date">Feb 2026</span></div><a href="https://coursera.org/verify/Y794R6PL7BQ8" target="_blank" class="cert-verify"><i class="fas fa-external-link-alt"></i> Verify</a></div>
+    <div class="cert-card"><div class="cert-logo yale"><i class="fas fa-university"></i></div><div class="cert-info"><h4>Financial Markets & Risk Management</h4><p>Yale University — via Coursera</p><span class="cert-date">Aug – Dec 2025</span></div><div class="cert-verify inactive"><i class="fas fa-shield-alt"></i> Verified</div></div>
+    <div class="cert-card"><div class="cert-logo hackerrank"><i class="fab fa-hackerrank"></i></div><div class="cert-info"><h4>Python (Basic) Certification</h4><p>HackerRank</p><span class="cert-date">Jan 2025</span></div><div class="cert-verify inactive"><i class="fas fa-shield-alt"></i> Verified</div></div>
+    <div class="cert-card"><div class="cert-logo kaggle"><i class="fab fa-kaggle"></i></div><div class="cert-info"><h4>Python Coder Badge</h4><p>Kaggle</p><span class="cert-date">2025</span></div><div class="cert-verify inactive"><i class="fas fa-shield-alt"></i> Verified</div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="section-header">
+    <span class="section-number">07</span>
+    <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <p class="contact-intro">I'm actively looking for <strong>Data Science</strong>, <strong>AI/ML</strong>, and <strong>Full-Stack</strong> opportunities. Let's build something great together.</p>
+      <div class="contact-links">
+        <a href="mailto:sasankdasam@gmail.com" class="contact-link"><div class="cl-icon"><i class="fas fa-envelope"></i></div><div class="cl-text"><span>Email</span><strong>sasankdasam@gmail.com</strong></div></a>
+        <a href="tel:+917799300070" class="contact-link"><div class="cl-icon"><i class="fas fa-phone"></i></div><div class="cl-text"><span>Phone</span><strong>+91-7799300070</strong></div></a>
+        <a href="https://www.linkedin.com/in/sasank-dasam-24717232b/" target="_blank" class="contact-link"><div class="cl-icon linkedin"><i class="fab fa-linkedin"></i></div><div class="cl-text"><span>LinkedIn</span><strong>Sasank Dasam</strong></div></a>
+        <a href="https://github.com/sasankdasam" target="_blank" class="contact-link"><div class="cl-icon github"><i class="fab fa-github"></i></div><div class="cl-text"><span>GitHub</span><strong>sasankdasam</strong></div></a>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-group"><label>Your Name</label><input type="text" placeholder="John Doe" required/></div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="john@example.com" required/></div>
+      <div class="form-group"><label>Subject</label><input type="text" placeholder="Internship Opportunity / Collaboration"/></div>
+      <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Hi Sasank, I'd love to discuss..." required></textarea></div>
+      <button type="submit" class="btn-primary full-width"><span>Send Message</span><i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo"><span class="logo-bracket">&lt;</span>Sasank<span class="logo-bracket">/&gt;</span></div>
+    <p class="footer-tagline">Building intelligent systems, one commit at a time.</p>
+    <div class="footer-links"><a href="#hero">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    <div class="footer-socials">
+      <a href="https://github.com/sasankdasam" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/sasank-dasam-24717232b/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://leetcode.com/u/SASI_070/" target="_blank"><i class="fas fa-code"></i></a>
+      <a href="https://www.kaggle.com/sasankdasam" target="_blank"><i class="fab fa-kaggle"></i></a>
+    </div>
+    <p class="footer-copy">© 2026 Sri Sai Sasank Dasam. All rights reserved.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
